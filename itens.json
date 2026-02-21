@@ -1,0 +1,1475 @@
+{
+  "weapons": [
+    {
+      "id": "wpn_dagger",
+      "name": "Adaga",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 0.5,
+      "cost": "2 PO",
+      "description": "Arma Simples Corpo a Corpo",
+      "data": { "damage": "1d4", "damageType": "perfurante", "properties": ["Acuidade", "Arremesso (Alcance 6/18)", "Leve"], "mastery": "Ágil" }
+    },
+    {
+      "id": "wpn_javelin",
+      "name": "Azagaia",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "5 PP",
+      "description": "Arma Simples Corpo a Corpo",
+      "data": { "damage": "1d6", "damageType": "perfurante", "properties": ["Arremesso (Alcance 9/36)"], "mastery": "Lentidão" }
+    },
+    {
+      "id": "wpn_quarterstaff",
+      "name": "Cajado",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 2.0,
+      "cost": "2 PP",
+      "description": "Arma Simples Corpo a Corpo",
+      "data": { "damage": "1d6", "damageType": "contundente", "properties": ["Versátil (1d8)"], "mastery": "Derrubar" }
+    },
+    {
+      "id": "wpn_club",
+      "name": "Clava",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "1 PP",
+      "description": "Arma Simples Corpo a Corpo",
+      "data": { "damage": "1d4", "damageType": "contundente", "properties": ["Leve"], "mastery": "Lentidão" }
+    },
+    {
+      "id": "wpn_greatclub",
+      "name": "Clava Grande",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 5.0,
+      "cost": "2 PP",
+      "description": "Arma Simples Corpo a Corpo",
+      "data": { "damage": "1d8", "damageType": "contundente", "properties": ["Duas Mãos"], "mastery": "Empurrar" }
+    },
+    {
+      "id": "wpn_sickle",
+      "name": "Foice",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "1 PO",
+      "description": "Arma Simples Corpo a Corpo",
+      "data": { "damage": "1d4", "damageType": "cortante", "properties": ["Leve"], "mastery": "Ágil" }
+    },
+    {
+      "id": "wpn_spear",
+      "name": "Lança",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 1.5,
+      "cost": "1 PO",
+      "description": "Arma Simples Corpo a Corpo",
+      "data": { "damage": "1d6", "damageType": "perfurante", "properties": ["Arremesso (Alcance 6/18)", "Versátil (1d8)"], "mastery": "Drenar" }
+    },
+    {
+      "id": "wpn_mace",
+      "name": "Maça",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 2.0,
+      "cost": "5 PO",
+      "description": "Arma Simples Corpo a Corpo",
+      "data": { "damage": "1d6", "damageType": "contundente", "properties": [], "mastery": "Drenar" }
+    },
+    {
+      "id": "wpn_handaxe",
+      "name": "Machadinha",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "5 PO",
+      "description": "Arma Simples Corpo a Corpo",
+      "data": { "damage": "1d6", "damageType": "cortante", "properties": ["Arremesso (Alcance 6/18)", "Leve"], "mastery": "Afligir" }
+    },
+    {
+      "id": "wpn_lighthammer",
+      "name": "Martelo Leve",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "2 PO",
+      "description": "Arma Simples Corpo a Corpo",
+      "data": { "damage": "1d4", "damageType": "contundente", "properties": ["Arremesso (Alcance 6/18)", "Leve"], "mastery": "Ágil" }
+    },
+    {
+      "id": "wpn_shortbow",
+      "name": "Arco Curto",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "25 PO",
+      "description": "Arma Simples à Distância",
+      "data": { "damage": "1d6", "damageType": "perfurante", "properties": ["Duas Mãos", "Munição (Alcance 24/96)"], "mastery": "Afligir" }
+    },
+    {
+      "id": "wpn_lightcrossbow",
+      "name": "Besta Leve",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 2.5,
+      "cost": "25 PO",
+      "description": "Arma Simples à Distância",
+      "data": { "damage": "1d8", "damageType": "perfurante", "properties": ["Duas Mãos", "Munição (Alcance 24/96)", "Recarga"], "mastery": "Lentidão" }
+    },
+    {
+      "id": "wpn_dart",
+      "name": "Dardo",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 0.15,
+      "cost": "5 PC",
+      "description": "Arma Simples à Distância",
+      "data": { "damage": "1d4", "damageType": "perfurante", "properties": ["Acuidade", "Arremesso (Alcance 6/18)"], "mastery": "Afligir" }
+    },
+    {
+      "id": "wpn_sling",
+      "name": "Funda",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 0,
+      "cost": "1 PP",
+      "description": "Arma Simples à Distância",
+      "data": { "damage": "1d4", "damageType": "contundente", "properties": ["Munição (Alcance 9/36)"], "mastery": "Lentidão" }
+    },
+    {
+      "id": "wpn_halberd",
+      "name": "Alabarda",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 3.0,
+      "cost": "20 PO",
+      "description": "Arma Marcial Corpo a Corpo",
+      "data": { "damage": "1d10", "damageType": "cortante", "properties": ["Duas Mãos", "Extensão", "Pesada"], "mastery": "Trespassar" }
+    },
+    {
+      "id": "wpn_whip",
+      "name": "Chicote",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 1.5,
+      "cost": "2 PO",
+      "description": "Arma Marcial Corpo a Corpo",
+      "data": { "damage": "1d4", "damageType": "cortante", "properties": ["Acuidade", "Extensão"], "mastery": "Lentidão" }
+    },
+    {
+      "id": "wpn_scimitar",
+      "name": "Cimitarra",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 1.5,
+      "cost": "25 PO",
+      "description": "Arma Marcial Corpo a Corpo",
+      "data": { "damage": "1d6", "damageType": "cortante", "properties": ["Acuidade", "Leve"], "mastery": "Ágil" }
+    },
+    {
+      "id": "wpn_shortsword",
+      "name": "Espada Curta",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "10 PO",
+      "description": "Arma Marcial Corpo a Corpo",
+      "data": { "damage": "1d6", "damageType": "perfurante", "properties": ["Acuidade", "Leve"], "mastery": "Afligir" }
+    },
+    {
+      "id": "wpn_greatsword",
+      "name": "Espada Grande",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 3.0,
+      "cost": "50 PO",
+      "description": "Arma Marcial Corpo a Corpo",
+      "data": { "damage": "2d6", "damageType": "cortante", "properties": ["Duas Mãos", "Pesada"], "mastery": "Garantido" }
+    },
+    {
+      "id": "wpn_longsword",
+      "name": "Espada Longa",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 1.5,
+      "cost": "15 PO",
+      "description": "Arma Marcial Corpo a Corpo",
+      "data": { "damage": "1d8", "damageType": "cortante", "properties": ["Versátil (1d10)"], "mastery": "Drenar" }
+    },
+    {
+      "id": "wpn_glaive",
+      "name": "Glaive",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 3.0,
+      "cost": "20 PO",
+      "description": "Arma Marcial Corpo a Corpo",
+      "data": { "damage": "1d10", "damageType": "cortante", "properties": ["Duas Mãos", "Extensão", "Pesada"], "mastery": "Garantido" }
+    },
+    {
+      "id": "wpn_lance",
+      "name": "Lança de Montaria",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 3.0,
+      "cost": "10 PO",
+      "description": "Arma Marcial Corpo a Corpo",
+      "data": { "damage": "1d10", "damageType": "perfurante", "properties": ["Duas Mãos (a menos que montado)", "Extensão", "Pesada"], "mastery": "Derrubar" }
+    },
+    {
+      "id": "wpn_pike",
+      "name": "Lança Longa",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 9.0,
+      "cost": "5 PO",
+      "description": "Arma Marcial Corpo a Corpo",
+      "data": { "damage": "1d10", "damageType": "perfurante", "properties": ["Duas Mãos", "Extensão", "Pesada"], "mastery": "Empurrar" }
+    },
+    {
+      "id": "wpn_morningstar",
+      "name": "Maça Estrela",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 2.0,
+      "cost": "15 PO",
+      "description": "Arma Marcial Corpo a Corpo",
+      "data": { "damage": "1d8", "damageType": "perfurante", "properties": [], "mastery": "Drenar" }
+    },
+    {
+      "id": "wpn_battleaxe",
+      "name": "Machado de Batalha",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 2.0,
+      "cost": "10 PO",
+      "description": "Arma Marcial Corpo a Corpo",
+      "data": { "damage": "1d8", "damageType": "cortante", "properties": ["Versátil (1d10)"], "mastery": "Derrubar" }
+    },
+    {
+      "id": "wpn_greataxe",
+      "name": "Machado Grande",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 3.5,
+      "cost": "30 PO",
+      "description": "Arma Marcial Corpo a Corpo",
+      "data": { "damage": "1d12", "damageType": "cortante", "properties": ["Duas Mãos", "Pesada"], "mastery": "Trespassar" }
+    },
+    {
+      "id": "wpn_maul",
+      "name": "Malho",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 5.0,
+      "cost": "10 PO",
+      "description": "Arma Marcial Corpo a Corpo",
+      "data": { "damage": "2d6", "damageType": "contundente", "properties": ["Duas Mãos", "Pesada"], "mastery": "Derrubar" }
+    },
+    {
+      "id": "wpn_flail",
+      "name": "Mangual",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "10 PO",
+      "description": "Arma Marcial Corpo a Corpo",
+      "data": { "damage": "1d8", "damageType": "contundente", "properties": [], "mastery": "Drenar" }
+    },
+    {
+      "id": "wpn_warhammer",
+      "name": "Martelo de Guerra",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 2.5,
+      "cost": "15 PO",
+      "description": "Arma Marcial Corpo a Corpo",
+      "data": { "damage": "1d8", "damageType": "contundente", "properties": ["Versátil (1d10)"], "mastery": "Empurrar" }
+    },
+    {
+      "id": "wpn_warpick",
+      "name": "Picareta de Guerra",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "5 PO",
+      "description": "Arma Marcial Corpo a Corpo",
+      "data": { "damage": "1d8", "damageType": "perfurante", "properties": ["Versátil (1d10)"], "mastery": "Drenar" }
+    },
+    {
+      "id": "wpn_rapier",
+      "name": "Rapieira",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "25 PO",
+      "description": "Arma Marcial Corpo a Corpo",
+      "data": { "damage": "1d8", "damageType": "perfurante", "properties": ["Acuidade"], "mastery": "Afligir" }
+    },
+    {
+      "id": "wpn_trident",
+      "name": "Tridente",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 2.0,
+      "cost": "5 PO",
+      "description": "Arma Marcial Corpo a Corpo",
+      "data": { "damage": "1d8", "damageType": "perfurante", "properties": ["Arremesso (Alcance 6/18)", "Versátil (1d10)"], "mastery": "Derrubar" }
+    },
+    {
+      "id": "wpn_longbow",
+      "name": "Arco Longo",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "50 PO",
+      "description": "Arma Marcial à Distância",
+      "data": { "damage": "1d8", "damageType": "perfurante", "properties": ["Duas Mãos", "Munição (Alcance 45/180)", "Pesada"], "mastery": "Lentidão" }
+    },
+    {
+      "id": "wpn_handcrossbow",
+      "name": "Besta de Mão",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 1.5,
+      "cost": "75 PO",
+      "description": "Arma Marcial à Distância",
+      "data": { "damage": "1d6", "damageType": "perfurante", "properties": ["Leve", "Munição (Alcance 9/36)", "Recarga"], "mastery": "Empurrar" }
+    },
+    {
+      "id": "wpn_heavycrossbow",
+      "name": "Besta Pesada",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 9.0,
+      "cost": "50 PO",
+      "description": "Arma Marcial à Distância",
+      "data": { "damage": "1d10", "damageType": "perfurante", "properties": ["Duas Mãos", "Munição (Alcance 30/120)", "Pesada", "Recarga"], "mastery": "Lentidão" }
+    },
+    {
+      "id": "wpn_musket",
+      "name": "Mosquete",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 5.0,
+      "cost": "500 PO",
+      "description": "Arma Marcial à Distância",
+      "data": { "damage": "1d12", "damageType": "perfurante", "properties": ["Duas Mãos", "Munição (Alcance 12/36)", "Recarga"], "mastery": "Lentidão" }
+    },
+    {
+      "id": "wpn_pistol",
+      "name": "Pistola",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 1.5,
+      "cost": "250 PO",
+      "description": "Arma Marcial à Distância",
+      "data": { "damage": "1d10", "damageType": "perfurante", "properties": ["Munição (Alcance 9/27)", "Recarga"], "mastery": "Afligir" }
+    },
+    {
+      "id": "wpn_blowgun",
+      "name": "Zarabatana",
+      "type": "weapon",
+      "rarity": "common",
+      "weight": 0.5,
+      "cost": "10 PO",
+      "description": "Arma Marcial à Distância",
+      "data": { "damage": "1", "damageType": "perfurante", "properties": ["Munição (Alcance 7,5/30)", "Recarga"], "mastery": "Afligir" }
+    }
+  ],
+  "armor": [
+    {
+      "id": "arm_padded",
+      "name": "Armadura Acolchoada",
+      "type": "armor",
+      "rarity": "common",
+      "weight": 4.0,
+      "cost": "5 PO",
+      "description": "Armadura Leve",
+      "data": { "acBase": 11, "dexBonus": true, "maxDex": null, "minStr": 0, "stealthDisadvantage": true }
+    },
+    {
+      "id": "arm_leather",
+      "name": "Armadura de Couro",
+      "type": "armor",
+      "rarity": "common",
+      "weight": 5.0,
+      "cost": "10 PO",
+      "description": "Armadura Leve",
+      "data": { "acBase": 11, "dexBonus": true, "maxDex": null, "minStr": 0, "stealthDisadvantage": false }
+    },
+    {
+      "id": "arm_studded_leather",
+      "name": "Armadura de Couro Batido",
+      "type": "armor",
+      "rarity": "common",
+      "weight": 6.5,
+      "cost": "45 PO",
+      "description": "Armadura Leve",
+      "data": { "acBase": 12, "dexBonus": true, "maxDex": null, "minStr": 0, "stealthDisadvantage": false }
+    },
+    {
+      "id": "arm_hide",
+      "name": "Gibão de Peles",
+      "type": "armor",
+      "rarity": "common",
+      "weight": 6.0,
+      "cost": "10 PO",
+      "description": "Armadura Média",
+      "data": { "acBase": 12, "dexBonus": true, "maxDex": 2, "minStr": 0, "stealthDisadvantage": false }
+    },
+    {
+      "id": "arm_chain_shirt",
+      "name": "Cota de Malha Parcial",
+      "type": "armor",
+      "rarity": "common",
+      "weight": 10.0,
+      "cost": "50 PO",
+      "description": "Armadura Média",
+      "data": { "acBase": 13, "dexBonus": true, "maxDex": 2, "minStr": 0, "stealthDisadvantage": false }
+    },
+    {
+      "id": "arm_scale_mail",
+      "name": "Loriga de Escamas",
+      "type": "armor",
+      "rarity": "common",
+      "weight": 22.0,
+      "cost": "50 PO",
+      "description": "Armadura Média",
+      "data": { "acBase": 14, "dexBonus": true, "maxDex": 2, "minStr": 0, "stealthDisadvantage": true }
+    },
+    {
+      "id": "arm_breastplate",
+      "name": "Couraça Peitoral",
+      "type": "armor",
+      "rarity": "common",
+      "weight": 10.0,
+      "cost": "400 PO",
+      "description": "Armadura Média",
+      "data": { "acBase": 14, "dexBonus": true, "maxDex": 2, "minStr": 0, "stealthDisadvantage": false }
+    },
+    {
+      "id": "arm_half_plate",
+      "name": "Placas Parcial",
+      "type": "armor",
+      "rarity": "common",
+      "weight": 20.0,
+      "cost": "750 PO",
+      "description": "Armadura Média",
+      "data": { "acBase": 15, "dexBonus": true, "maxDex": 2, "minStr": 0, "stealthDisadvantage": true }
+    },
+    {
+      "id": "arm_ring_mail",
+      "name": "Cota de Anéis",
+      "type": "armor",
+      "rarity": "common",
+      "weight": 20.0,
+      "cost": "30 PO",
+      "description": "Armadura Pesada",
+      "data": { "acBase": 14, "dexBonus": false, "maxDex": 0, "minStr": 0, "stealthDisadvantage": true }
+    },
+    {
+      "id": "arm_chain_mail",
+      "name": "Cota de Malha",
+      "type": "armor",
+      "rarity": "common",
+      "weight": 27.0,
+      "cost": "75 PO",
+      "description": "Armadura Pesada",
+      "data": { "acBase": 16, "dexBonus": false, "maxDex": 0, "minStr": 13, "stealthDisadvantage": true }
+    },
+    {
+      "id": "arm_splint",
+      "name": "Armadura de Tala",
+      "type": "armor",
+      "rarity": "common",
+      "weight": 30.0,
+      "cost": "200 PO",
+      "description": "Armadura Pesada",
+      "data": { "acBase": 17, "dexBonus": false, "maxDex": 0, "minStr": 15, "stealthDisadvantage": true }
+    },
+    {
+      "id": "arm_plate",
+      "name": "Armadura de Placas",
+      "type": "armor",
+      "rarity": "common",
+      "weight": 32.0,
+      "cost": "1500 PO",
+      "description": "Armadura Pesada",
+      "data": { "acBase": 18, "dexBonus": false, "maxDex": 0, "minStr": 15, "stealthDisadvantage": true }
+    },
+    {
+      "id": "arm_shield",
+      "name": "Escudo",
+      "type": "shield",
+      "rarity": "common",
+      "weight": 3.0,
+      "cost": "10 PO",
+      "description": "Equipado em uma mão",
+      "data": { "acBonus": 2, "stealthDisadvantage": false }
+    }
+  ],
+  "gear": [
+    {
+      "id": "itm_acid",
+      "name": "Ácido",
+      "type": "consumable",
+      "rarity": "common",
+      "weight": 0.5,
+      "cost": "25 PO",
+      "description": "Causa 2d6 de dano Ácido com um ataque à distância bem sucedido."
+    },
+    {
+      "id": "itm_holy_water",
+      "name": "Água Benta",
+      "type": "consumable",
+      "rarity": "common",
+      "weight": 0.5,
+      "cost": "25 PO",
+      "description": "Causa 2d8 de dano Radiante a Ínferos e Mortos-vivos num ataque bem sucedido."
+    },
+    {
+      "id": "itm_pouch",
+      "name": "Algibeira",
+      "type": "container",
+      "rarity": "common",
+      "weight": 0.5,
+      "cost": "5 PP",
+      "description": "Comporta até 3 kg em um volume de 6 litros."
+    },
+    {
+      "id": "itm_quiver",
+      "name": "Aljava",
+      "type": "container",
+      "rarity": "common",
+      "weight": 0.5,
+      "cost": "1 PO",
+      "description": "Armazena até 20 Flechas."
+    },
+    {
+      "id": "itm_antitoxin",
+      "name": "Antitoxina",
+      "type": "consumable",
+      "rarity": "common",
+      "weight": 0,
+      "cost": "50 PO",
+      "description": "Garante Vantagem nas salvaguardas contra veneno por 1 hora."
+    },
+    {
+      "id": "itm_signal_whistle",
+      "name": "Apito Sinalizador",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 0,
+      "cost": "5 PC",
+      "description": "Produz um som que pode ser ouvido a até 180 metros."
+    },
+    {
+      "id": "itm_battering_ram",
+      "name": "Aríete Portável",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 16.5,
+      "cost": "4 PO",
+      "description": "Concede +4 ou Vantagem (se ajudado) para arrombar portas."
+    },
+    {
+      "id": "itm_hunting_trap",
+      "name": "Armadilha de Caça",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 12.5,
+      "cost": "5 PO",
+      "description": "Causa 1d4 de dano Perfurante e imobiliza criaturas que pisarem (Salvaguarda Des CD 13)."
+    },
+    {
+      "id": "itm_grappling_hook",
+      "name": "Arpéu",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 2.0,
+      "cost": "2 PO",
+      "description": "Pode ser arremessado para ancorar uma corda."
+    },
+    {
+      "id": "itm_bucket",
+      "name": "Balde",
+      "type": "container",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "5 PC",
+      "description": "Armazena até 0,3 metro cúbico."
+    },
+    {
+      "id": "itm_pole",
+      "name": "Baliza",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 3.5,
+      "cost": "5 PC",
+      "description": "Haste de 3 metros, útil para testar armadilhas e saltos."
+    },
+    {
+      "id": "itm_barrel",
+      "name": "Barril",
+      "type": "container",
+      "rarity": "common",
+      "weight": 35.0,
+      "cost": "2 PO",
+      "description": "Armazena até 160 litros de líquido."
+    },
+    {
+      "id": "itm_chest",
+      "name": "Baú",
+      "type": "container",
+      "rarity": "common",
+      "weight": 12.5,
+      "cost": "5 PO",
+      "description": "Armazena até 0,35 metros cúbicos de conteúdo."
+    },
+    {
+      "id": "itm_component_pouch",
+      "name": "Bolsa de Componentes",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "25 PO",
+      "description": "Contém todos os componentes materiais sem custo para magias."
+    },
+    {
+      "id": "itm_lock",
+      "name": "Cadeado",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 0.5,
+      "cost": "10 PO",
+      "description": "Acompanha chave. Pode ser aberto com ferramentas de ladrão (CD 15)."
+    },
+    {
+      "id": "itm_tinderbox",
+      "name": "Caixa para Fogo",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 0.5,
+      "cost": "5 PP",
+      "description": "Usado para acender tochas e fogueiras."
+    },
+    {
+      "id": "itm_ink_pen",
+      "name": "Caneta Tinteiro",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 0,
+      "cost": "2 PC",
+      "description": "Usada com tinta para escrever."
+    },
+    {
+      "id": "itm_waterskin",
+      "name": "Cantil (cheio)",
+      "type": "container",
+      "rarity": "common",
+      "weight": 2.5,
+      "cost": "2 PP",
+      "description": "Comporta até 2 litros de água."
+    },
+    {
+      "id": "itm_basket",
+      "name": "Cesta",
+      "type": "container",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "4 PP",
+      "description": "Armazena até 20 kg."
+    },
+    {
+      "id": "itm_blanket",
+      "name": "Cobertor",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 1.5,
+      "cost": "5 PP",
+      "description": "Garante Vantagem em salvaguardas contra frio extremo."
+    },
+    {
+      "id": "itm_rope",
+      "name": "Corda",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 2.5,
+      "cost": "1 PO",
+      "description": "Corda resistente. Pode ser rompida com Força CD 20."
+    },
+    {
+      "id": "itm_string",
+      "name": "Cordão",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 0,
+      "cost": "1 PP",
+      "description": "Fio de 3 metros de comprimento."
+    },
+    {
+      "id": "itm_chain",
+      "name": "Corrente",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 5.0,
+      "cost": "5 PO",
+      "description": "Pode ser usada para prender criaturas. Rompida com Força CD 20."
+    },
+    {
+      "id": "itm_ladder",
+      "name": "Escada",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 12.5,
+      "cost": "1 PP",
+      "description": "Escada de 3 metros de altura."
+    },
+    {
+      "id": "itm_ball_bearings",
+      "name": "Esferas de Metal",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "1 PO",
+      "description": "Cobre uma área de 3x3m. Criaturas podem cair (Salvaguarda Des CD 10)."
+    },
+    {
+      "id": "itm_mirror",
+      "name": "Espelho",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 0.25,
+      "cost": "5 PO",
+      "description": "Espelho de aço portátil."
+    },
+    {
+      "id": "itm_iron_spikes",
+      "name": "Estacas de Ferro",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 2.5,
+      "cost": "1 PO",
+      "description": "Pacote de dez. Usadas para prender cordas ou travar portas."
+    },
+    {
+      "id": "itm_map_case",
+      "name": "Estojo, Mapa ou Pergaminho",
+      "type": "container",
+      "rarity": "common",
+      "weight": 0.5,
+      "cost": "1 PO",
+      "description": "Armazena até 10 folhas de papel ou 5 de pergaminho."
+    },
+    {
+      "id": "itm_crossbow_bolt_case",
+      "name": "Estojo, Virote de Besta",
+      "type": "container",
+      "rarity": "common",
+      "weight": 0.5,
+      "cost": "1 PO",
+      "description": "Armazena até 20 Virotes."
+    },
+    {
+      "id": "itm_caltrops",
+      "name": "Estrepes",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "1 PO",
+      "description": "Cobre uma área de 1,5x1,5m. Causa dano e reduz deslocamento a 0."
+    },
+    {
+      "id": "itm_arcane_focus",
+      "name": "Foco Arcano",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "10 PO",
+      "description": "Usado para canalizar magia arcana. Variavel."
+    },
+    {
+      "id": "itm_druidic_focus",
+      "name": "Foco Druídico",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "5 PO",
+      "description": "Usado para canalizar magia primitiva. Variavel."
+    },
+    {
+      "id": "itm_alchemists_fire",
+      "name": "Fogo Alquímico",
+      "type": "consumable",
+      "rarity": "common",
+      "weight": 0.5,
+      "cost": "50 PO",
+      "description": "Causa 1d4 de dano Ígneo inicial e deixa o alvo em combustão."
+    },
+    {
+      "id": "itm_flask",
+      "name": "Frasco",
+      "type": "container",
+      "rarity": "common",
+      "weight": 0,
+      "cost": "1 PO",
+      "description": "Armazena até 150 mililitros."
+    },
+    {
+      "id": "itm_glass_bottle",
+      "name": "Garrafa de Vidro (1 litro)",
+      "type": "container",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "2 PO",
+      "description": "Armazena até 1 litro."
+    },
+    {
+      "id": "itm_manacles",
+      "name": "Grilhões",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 3.0,
+      "cost": "2 PO",
+      "description": "Acompanha chave. Fuga exige Acrobacia CD 20."
+    },
+    {
+      "id": "itm_jug",
+      "name": "Jarro (4 litros)",
+      "type": "container",
+      "rarity": "common",
+      "weight": 2.0,
+      "cost": "2 PC",
+      "description": "Armazena até 4 litros."
+    },
+    {
+      "id": "itm_entertainers_pack",
+      "name": "Kit de Artista",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 29.0,
+      "cost": "40 PO",
+      "description": "Contém itens básicos para artistas."
+    },
+    {
+      "id": "itm_burglars_pack",
+      "name": "Kit de Assaltante",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 21.0,
+      "cost": "16 PO",
+      "description": "Contém itens essenciais para ladinos."
+    },
+    {
+      "id": "itm_explorers_pack",
+      "name": "Kit de Aventureiro",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 27.5,
+      "cost": "10 PO",
+      "description": "Mochila e equipamentos básicos de viagem."
+    },
+    {
+      "id": "itm_healers_kit",
+      "name": "Kit de Curandeiro",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 1.5,
+      "cost": "5 PO",
+      "description": "10 usos. Permite estabilizar criaturas sem teste de Medicina."
+    },
+    {
+      "id": "itm_diplomats_pack",
+      "name": "Kit de Diplomata",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 19.5,
+      "cost": "39 PO",
+      "description": "Equipamento refinado para burocratas."
+    },
+    {
+      "id": "itm_scholars_pack",
+      "name": "Kit de Erudito",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 11.0,
+      "cost": "40 PO",
+      "description": "Equipamento para escribas e magos."
+    },
+    {
+      "id": "itm_climbers_kit",
+      "name": "Kit de Escalada",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 6.0,
+      "cost": "25 PO",
+      "description": "Permite se ancorar e previne quedas longas."
+    },
+    {
+      "id": "itm_dungeoneers_pack",
+      "name": "Kit de Explorador de Masmorras",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 27.5,
+      "cost": "12 PO",
+      "description": "Itens pesados e ferramentas de exploração."
+    },
+    {
+      "id": "itm_priests_pack",
+      "name": "Kit de Sacerdote",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 14.5,
+      "cost": "33 PO",
+      "description": "Itens devocionais e suprimentos."
+    },
+    {
+      "id": "itm_lamp",
+      "name": "Lâmpada",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 0.5,
+      "cost": "5 PP",
+      "description": "Emite luz em um raio de 4,5 metros."
+    },
+    {
+      "id": "itm_hooded_lantern",
+      "name": "Lanterna Coberta",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "5 PO",
+      "description": "Emite luz em um raio de 9 metros. Pode ser coberta."
+    },
+    {
+      "id": "itm_bullseye_lantern",
+      "name": "Lanterna Foca-facho",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "10 PO",
+      "description": "Emite luz em um cone de 18 metros."
+    },
+    {
+      "id": "itm_book",
+      "name": "Livro",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 2.5,
+      "cost": "25 PO",
+      "description": "Fornece bônus +5 em testes de conhecimento do tema."
+    },
+    {
+      "id": "itm_spyglass",
+      "name": "Luneta",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 0.5,
+      "cost": "1000 PO",
+      "description": "Amplia a visão de objetos distantes."
+    },
+    {
+      "id": "itm_magnifying_glass",
+      "name": "Lupa",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 0,
+      "cost": "100 PO",
+      "description": "Vantagem para inspecionar itens detalhados ou iniciar fogo."
+    },
+    {
+      "id": "itm_map",
+      "name": "Mapa",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 0,
+      "cost": "1 PO",
+      "description": "Garante +5 em Sobrevivência na área mapeada."
+    },
+    {
+      "id": "itm_backpack",
+      "name": "Mochila",
+      "type": "container",
+      "rarity": "common",
+      "weight": 2.5,
+      "cost": "2 PO",
+      "description": "Armazena até 15 kg."
+    },
+    {
+      "id": "itm_oil",
+      "name": "Óleo",
+      "type": "consumable",
+      "rarity": "common",
+      "weight": 0.5,
+      "cost": "1 PP",
+      "description": "Combustível para lanternas ou pode ser arremessado como arma incendiária."
+    },
+    {
+      "id": "itm_shovel",
+      "name": "Pá",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 2.5,
+      "cost": "2 PO",
+      "description": "Usada para escavar."
+    },
+    {
+      "id": "itm_paper",
+      "name": "Papel",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 0,
+      "cost": "2 PP",
+      "description": "Folha para escrita."
+    },
+    {
+      "id": "itm_crowbar",
+      "name": "Pé de Cabra",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 2.5,
+      "cost": "2 PO",
+      "description": "Garante Vantagem em testes de Força onde alavancagem pode ser aplicada."
+    },
+    {
+      "id": "itm_perfume",
+      "name": "Perfume",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 0,
+      "cost": "5 PO",
+      "description": "Garante Vantagem em Persuasão com humanoides próximos por 1h."
+    },
+    {
+      "id": "itm_parchment",
+      "name": "Pergaminho",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 0,
+      "cost": "1 PP",
+      "description": "Material resistente para escrita."
+    },
+    {
+      "id": "itm_spell_scroll_1",
+      "name": "Pergaminho Mágico (1° Círculo)",
+      "type": "magic_item",
+      "rarity": "common",
+      "weight": 0,
+      "cost": "50 PO",
+      "description": "Permite conjurar uma magia específica de 1º Círculo."
+    },
+    {
+      "id": "itm_spell_scroll_cantrip",
+      "name": "Pergaminho Mágico (Truque)",
+      "type": "magic_item",
+      "rarity": "common",
+      "weight": 0,
+      "cost": "30 PO",
+      "description": "Permite conjurar um truque específico."
+    },
+    {
+      "id": "itm_potion_healing",
+      "name": "Poção de Cura",
+      "type": "consumable",
+      "rarity": "common",
+      "weight": 0.25,
+      "cost": "50 PO",
+      "description": "Restaura 2d4 + 2 pontos de vida.",
+      "data": { "healing": "2d4+2" }
+    },
+    {
+      "id": "itm_pot",
+      "name": "Pote",
+      "type": "container",
+      "rarity": "common",
+      "weight": 0.5,
+      "cost": "2 PC",
+      "description": "Frasco de tamanho médio."
+    },
+    {
+      "id": "itm_iron_pot",
+      "name": "Pote, Ferro",
+      "type": "container",
+      "rarity": "common",
+      "weight": 5.0,
+      "cost": "2 PO",
+      "description": "Comporta até 4 litros."
+    },
+    {
+      "id": "itm_rations",
+      "name": "Rações",
+      "type": "consumable",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "5 PP",
+      "description": "Alimentos prontos para viagem (1 dia)."
+    },
+    {
+      "id": "itm_net",
+      "name": "Rede",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 1.5,
+      "cost": "1 PO",
+      "description": "Arremessável. Alvo falha em Des CD 8+Mods fica Contido."
+    },
+    {
+      "id": "itm_block_and_tackle",
+      "name": "Roldana e Polias",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 2.5,
+      "cost": "1 PO",
+      "description": "Permite içar até quatro vezes o peso normal."
+    },
+    {
+      "id": "itm_clothes_costume",
+      "name": "Roupas, Fantasia",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 2.0,
+      "cost": "5 PO",
+      "description": "Vantagem para se passar por outra pessoa."
+    },
+    {
+      "id": "itm_clothes_fine",
+      "name": "Roupas, Finas",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 3.0,
+      "cost": "15 PO",
+      "description": "Roupas caras para alta sociedade."
+    },
+    {
+      "id": "itm_clothes_travelers",
+      "name": "Roupas, Viagem",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 2.0,
+      "cost": "2 PO",
+      "description": "Resistentes para viagens."
+    },
+    {
+      "id": "itm_sack",
+      "name": "Saca",
+      "type": "container",
+      "rarity": "common",
+      "weight": 0.25,
+      "cost": "1 PC",
+      "description": "Armazena até 15 kg."
+    },
+    {
+      "id": "itm_bedroll",
+      "name": "Saco de Dormir",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 3.5,
+      "cost": "1 PO",
+      "description": "Sucesso automático contra frio extremo para dormir."
+    },
+    {
+      "id": "itm_holy_symbol",
+      "name": "Símbolo Sagrado",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 0.5,
+      "cost": "5 PO",
+      "description": "Foco de conjuração divino."
+    },
+    {
+      "id": "itm_bell",
+      "name": "Sino",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 0,
+      "cost": "1 PO",
+      "description": "O som viaja até 18 metros."
+    },
+    {
+      "id": "itm_tent",
+      "name": "Tenda",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 10.0,
+      "cost": "2 PO",
+      "description": "Acomoda duas criaturas."
+    },
+    {
+      "id": "itm_ink",
+      "name": "Tinta",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 0,
+      "cost": "10 PO",
+      "description": "Suficiente para 500 páginas."
+    },
+    {
+      "id": "itm_torch",
+      "name": "Tocha",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 0.5,
+      "cost": "1 PC",
+      "description": "Queima por 1h emitindo luz. Pode atacar (1 de dano ígneo)."
+    },
+    {
+      "id": "itm_robes",
+      "name": "Túnica",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 2.0,
+      "cost": "1 PO",
+      "description": "Traje cerimonial."
+    },
+    {
+      "id": "itm_candle",
+      "name": "Vela",
+      "type": "gear",
+      "rarity": "common",
+      "weight": 0,
+      "cost": "1 PC",
+      "description": "Luz num raio de 1,5m por 1h."
+    },
+    {
+      "id": "itm_basic_poison",
+      "name": "Veneno Básico",
+      "type": "consumable",
+      "rarity": "common",
+      "weight": 0,
+      "cost": "100 PO",
+      "description": "Aplica 1d4 de dano venenoso a uma arma por 1 minuto."
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool_carpenters",
+      "name": "Ferramentas de Carpinteiro",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 3.0,
+      "cost": "8 PO",
+      "description": "Usado para selar portas ou fabricar itens de madeira."
+    },
+    {
+      "id": "tool_cartographers",
+      "name": "Ferramentas de Cartógrafo",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 3.0,
+      "cost": "15 PO",
+      "description": "Usado para elaborar mapas."
+    },
+    {
+      "id": "tool_leatherworkers",
+      "name": "Ferramentas de Coureiro",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 2.5,
+      "cost": "5 PO",
+      "description": "Trabalho e fabricação com couro."
+    },
+    {
+      "id": "tool_woodcarvers",
+      "name": "Ferramentas de Entalhador",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 2.5,
+      "cost": "1 PO",
+      "description": "Entalhar padrões ou fabricar pequenos itens de madeira."
+    },
+    {
+      "id": "tool_smiths",
+      "name": "Ferramentas de Ferreiro",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 4.0,
+      "cost": "20 PO",
+      "description": "Forçar portas ou fabricar itens de metal."
+    },
+    {
+      "id": "tool_tinkers",
+      "name": "Ferramentas de Funileiro",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 5.0,
+      "cost": "50 PO",
+      "description": "Montar invenções mecânicas Minúsculas ou fabricar itens finos."
+    },
+    {
+      "id": "tool_jewelers",
+      "name": "Ferramentas de Joalheiro",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "25 PO",
+      "description": "Discernir valor de gemas e fabricar focos arcanos."
+    },
+    {
+      "id": "tool_potters",
+      "name": "Ferramentas de Oleiro",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 1.5,
+      "cost": "10 PO",
+      "description": "Trabalhar com argila e cerâmica."
+    },
+    {
+      "id": "tool_masons",
+      "name": "Ferramentas de Pedreiro",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 4.0,
+      "cost": "10 PO",
+      "description": "Trabalhar com pedras, cinzelar buracos."
+    },
+    {
+      "id": "tool_cobblers",
+      "name": "Ferramentas de Sapateiro",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 2.5,
+      "cost": "5 PO",
+      "description": "Modificar calçados e criar kits de escalada."
+    },
+    {
+      "id": "tool_weavers",
+      "name": "Ferramentas de Tecelão",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 2.5,
+      "cost": "1 PO",
+      "description": "Reparar e fabricar tecidos e vestimentas."
+    },
+    {
+      "id": "tool_glassblowers",
+      "name": "Ferramentas de Vidreiro",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 2.5,
+      "cost": "30 PO",
+      "description": "Trabalhar com vidro, lunetas e lupas."
+    },
+    {
+      "id": "tool_alchemists",
+      "name": "Suprimentos de Alquimista",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 4.0,
+      "cost": "50 PO",
+      "description": "Identificar substâncias, criar fogo alquímico e ácidos."
+    },
+    {
+      "id": "tool_calligraphers",
+      "name": "Suprimentos de Calígrafo",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 2.5,
+      "cost": "10 PO",
+      "description": "Escrever pergaminhos mágicos e textos difíceis de falsificar."
+    },
+    {
+      "id": "tool_brewers",
+      "name": "Suprimentos de Cervejeiro",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 4.5,
+      "cost": "20 PO",
+      "description": "Detectar veneno em bebidas e fabricar antitoxinas."
+    },
+    {
+      "id": "tool_painters",
+      "name": "Suprimentos de Pintor",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 2.5,
+      "cost": "10 PO",
+      "description": "Pinturas e fabricação de símbolos sagrados."
+    },
+    {
+      "id": "tool_cooks",
+      "name": "Utensílios de Cozinheiro",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 4.0,
+      "cost": "1 PO",
+      "description": "Melhorar sabor e fabricar rações."
+    },
+    {
+      "id": "tool_thieves",
+      "name": "Ferramentas de Ladrão",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 0.5,
+      "cost": "25 PO",
+      "description": "Abrir fechaduras e desarmar armadilhas."
+    },
+    {
+      "id": "tool_navigators",
+      "name": "Ferramentas de Navegador",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "25 PO",
+      "description": "Traçar rotas e observar as estrelas."
+    },
+    {
+      "id": "tool_musical",
+      "name": "Instrumento Musical",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "Varia",
+      "description": "Alaúde, Flauta, Tambor, Lira, etc."
+    },
+    {
+      "id": "tool_disguise",
+      "name": "Kit de Disfarce",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 1.5,
+      "cost": "25 PO",
+      "description": "Usado para aplicar maquiagem e se disfarçar."
+    },
+    {
+      "id": "tool_forgery",
+      "name": "Kit de Falsificação",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 2.5,
+      "cost": "15 PO",
+      "description": "Imitar caligrafia e criar selos falsos."
+    },
+    {
+      "id": "tool_herbalism",
+      "name": "Kit de Herbalismo",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 1.5,
+      "cost": "5 PO",
+      "description": "Identificar plantas e fabricar poções de cura."
+    },
+    {
+      "id": "tool_gaming",
+      "name": "Kit de Jogos",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 0,
+      "cost": "Varia",
+      "description": "Dados, Baralho, Xadrez-do-Dragão, etc."
+    },
+    {
+      "id": "tool_poisoners",
+      "name": "Kit de Veneno",
+      "type": "tool",
+      "rarity": "common",
+      "weight": 1.0,
+      "cost": "50 PO",
+      "description": "Detectar e fabricar venenos."
+    }
+  ]
+}
