@@ -1,5 +1,6 @@
 {
-  "weapons": [
+  "version": 1,
+  "weapon": [
     {
       "id": "wpn_dagger",
       "name": "Adaga",
@@ -501,9 +502,11 @@
       "cost": "1500 PO",
       "description": "Armadura Pesada",
       "data": { "acBase": 18, "dexBonus": false, "maxDex": 0, "minStr": 15, "stealthDisadvantage": true }
-    },
+    }
+  ],
+  "shield": [
     {
-      "id": "arm_shield",
+      "id": "shd_shield",
       "name": "Escudo",
       "type": "shield",
       "rarity": "common",
@@ -1470,6 +1473,18 @@
       "weight": 1.0,
       "cost": "50 PO",
       "description": "Detectar e fabricar venenos."
+    }
+  ],
+  "grimoire": [
+    {
+      "id": "grm_standard",
+      "name": "Grimório Padrão",
+      "type": "grimoire",
+      "rarity": "common",   
+      "weight": 1.5,
+      "cost": "50 PO",
+      "description": "Um livro encadernado em couro com 100 páginas de pergaminho, usado para inscrever magias.",
+      "data": {}
     }
   ]
 }
